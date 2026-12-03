@@ -46,11 +46,10 @@ try {
 
   return (
     <div className="min-h-screen flex">
-      {/* Ліва сторона: Брендинг / Спортивна атмосфера */}
+      
       <div className="hidden lg:flex lg:w-1/2 bg-zinc-950 relative flex-col justify-between p-12 text-white overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-blue-900/30 via-zinc-950 to-emerald-950/20 z-0" />
 
-        {/* Логотип */}
         <div className="relative z-10 flex items-center space-x-3">
           <div className="w-10 h-10 rounded-xl bg-emerald-500 flex items-center justify-center font-bold text-zinc-950 text-xl">
             T
@@ -60,19 +59,13 @@ try {
 
         {/* Слоган */}
         <div className="relative z-10 my-auto max-w-md">
-          <span className="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-400 uppercase bg-emerald-500/10 rounded-full border border-emerald-500/20">
-            Master&apos;s Thesis Project
-          </span>
           <h1 className="text-4xl font-extrabold tracking-tight leading-tight mb-4">
-            З поверненням до <span className="text-emerald-400">тренувального процесу</span>.
+            З поверненням до <span className="text-emerald-400">тренувального процесу</span>
           </h1>
-          <p className="text-zinc-400 text-sm leading-relaxed">
-            Авторизуйтесь, щоб переглянути актуальний індекс форми, графіки CTL/ATL та свіжі рекомендації до наступного старту.
-          </p>
         </div>
       </div>
 
-      {/* Права сторона: Форма входу */}
+
       <div className="w-full lg:w-1/2 flex items-center justify-center p-8 bg-zinc-900 text-zinc-100">
         <div className="w-full max-w-md space-y-8 bg-zinc-950/60 p-8 rounded-2xl border border-zinc-800/80 shadow-2xl backdrop-blur-xl">
 
